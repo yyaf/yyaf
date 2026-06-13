@@ -16,9 +16,9 @@
 
 - ⚡ Fun fact **I think I am funny**
 
-- 👨‍💻 All of my projects are available at **[https://blog.xid.pp.ua](https://blog.xid.pp.ua)**
+- 👨‍💻 All of my projects are available at **[https://blog.xid.pp.ua](https://xid.pp.ua)**
 
-- 📝 I regularly write articles on **[https://blog.xid.pp.ua](https://blog.xid.pp.ua)**
+- 📝 I regularly write articles on **[https://blog.xid.pp.ua](https://xid.pp.ua)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
